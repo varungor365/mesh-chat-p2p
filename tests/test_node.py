@@ -1,6 +1,8 @@
+
 import pytest
-import asyncio
+
 from mesh_chat.node import MeshNode
+
 
 @pytest.mark.asyncio
 async def test_webrtc_handshake():

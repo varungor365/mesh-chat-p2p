@@ -1,8 +1,9 @@
 import argparse
 import asyncio
 import sys
+
 from rich.console import Console
-from rich.prompt import Prompt
+
 from mesh_chat.node import MeshNode
 
 console = Console()

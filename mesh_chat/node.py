@@ -1,7 +1,8 @@
-import asyncio
 import json
-from aiortc import RTCPeerConnection, RTCSessionDescription, RTCDataChannel
+
+from aiortc import RTCDataChannel, RTCPeerConnection
 from aiortc.contrib.signaling import object_from_string, object_to_string
+
 
 class MeshNode:
     def __init__(self, username: str):
@@ -22,7 +23,7 @@ class MeshNode:
                 data = json.loads(message)
                 if self._on_message_callback:
                     self._on_message_callback(data["sender"], data["text"])
-            except:
+            except:  # noqa: E722, S110
                 pass
                 
         @channel.on("close")
