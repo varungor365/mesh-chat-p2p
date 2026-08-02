@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mesh-chat-p2p"
+version = "1.0.0"
+description = "🌐 A decentralized, terminal-based P2P chat application using WebRTC and Python."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Varun Ruhella" }]
+keywords = ["p2p", "chat", "mesh", "webrtc", "decentralized", "terminal"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "aiortc>=1.6.0",
+    "rich>=13.0.0",
+    "websockets>=12.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+    "pytest-asyncio>=0.23.0"
+]
+
+[project.scripts]
+meshchat = "mesh_chat.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/varungor365/mesh-chat-p2p"
+Repository = "https://github.com/varungor365/mesh-chat-p2p"

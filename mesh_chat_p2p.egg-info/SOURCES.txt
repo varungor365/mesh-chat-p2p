@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+mesh_chat/__init__.py
+mesh_chat/cli.py
+mesh_chat/node.py
+mesh_chat_p2p.egg-info/PKG-INFO
+mesh_chat_p2p.egg-info/SOURCES.txt
+mesh_chat_p2p.egg-info/dependency_links.txt
+mesh_chat_p2p.egg-info/entry_points.txt
+mesh_chat_p2p.egg-info/requires.txt
+mesh_chat_p2p.egg-info/top_level.txt
+tests/test_node.py

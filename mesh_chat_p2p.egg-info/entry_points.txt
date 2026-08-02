@@ -1,0 +1,2 @@
+[console_scripts]
+meshchat = mesh_chat.cli:main
